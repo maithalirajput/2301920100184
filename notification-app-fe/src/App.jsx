@@ -1,3 +1,15 @@
+import { useEffect } from "react";
+import { registerUser } from "./api/auth";
+
 export default function App() {
-  return "Notifications App";
+
+ // useEffect(() => {
+   // registerUser();
+//  }, []);
+
+  return (
+    <div>
+      <h1>Notifications App</h1>
+    </div>
+  );
 }
